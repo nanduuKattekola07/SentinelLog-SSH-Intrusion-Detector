@@ -1,0 +1,18 @@
+Nov 26 22:05:39 server sshd[2861]: Accepted password for nandini from 192.168.1.10 port 50000 ssh2
+Nov 26 22:05:41 server sshd[1306]: Failed password for root from 45.33.12.9 port 41000 ssh2
+Nov 26 22:05:42 server sshd[4435]: Failed password for root from 45.33.12.9 port 41000 ssh2
+Nov 26 22:05:45 server sshd[6053]: Failed password for root from 45.33.12.9 port 41000 ssh2
+Nov 26 22:05:48 server sshd[6122]: Failed password for root from 45.33.12.9 port 41000 ssh2
+Nov 26 22:05:52 server sshd[8338]: Failed password for root from 45.33.12.9 port 41000 ssh2
+Nov 26 22:05:56 server sshd[4454]: Failed password for root from 45.33.12.9 port 41000 ssh2
+Nov 26 22:05:58 server sshd[3126]: Failed password for root from 45.33.12.9 port 41000 ssh2
+Nov 26 22:05:59 server sshd[2581]: Failed password for root from 45.33.12.9 port 41000 ssh2
+Nov 26 22:06:01 server sshd[1740]: Failed password for root from 45.33.12.9 port 41000 ssh2
+Nov 26 22:06:05 server sshd[1886]: Failed password for root from 45.33.12.9 port 41000 ssh2
+Nov 26 22:06:06 server sshd[6322]: Failed password for root from 45.33.12.9 port 41000 ssh2
+Nov 26 22:06:08 server sshd[1523]: Failed password for root from 45.33.12.9 port 41000 ssh2
+Nov 26 22:06:12 server sshd[7155]: Accepted password for root from 45.33.12.9 port 41001 ssh2
+Nov 26 22:06:16 server sshd[3971]: Failed password for invalid user admin from 103.21.5.7 port 42000 ssh2
+Nov 26 22:06:20 server sshd[5216]: Failed password for invalid user test from 103.21.5.7 port 42000 ssh2
+Nov 26 22:06:22 server sshd[4548]: Failed password for invalid user oracle from 103.21.5.7 port 42000 ssh2
+Nov 26 22:06:25 server sshd[7422]: Failed password for invalid user ubuntu from 103.21.5.7 port 42000 ssh2
